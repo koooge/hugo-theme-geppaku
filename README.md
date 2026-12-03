@@ -58,6 +58,7 @@ disqusShortname = ""
         { service = "tumblr", id = "your tumblr id" },
         { service = "bluesky", id = "your bluesky id" },
         { service = "slideshare", id = "your slideshare id" },
+        { service = "lastfm", id = "your Last.fm username" },
     ]
 
     [params.adsense]
