@@ -35,6 +35,8 @@
             <a href="https://bsky.app/profile/{{ .id }}" rel="noopener" target="_blank" class="inline-svg">{{ partial "fontawesome.html" "square-bluesky-brands-solid" }}</a>
             {{ else if eq .service "slideshare" }}
             <a href="https://www.slideshare.net/{{ .id }}/" rel="noopener" target="_blank" class="inline-svg">{{ partial "fontawesome.html" "slideshare" }}</a>
+            {{ else if eq .service "lastfm" }}
+            <a href="https://www.last.fm/user/{{ .id }}" rel="noopener" target="_blank" class="inline-svg" aria-label="Last.fm">{{ partial "fontawesome.html" "square-lastfm" }}</a>
             {{ end }}
           {{ end }}
         {{ end }}
